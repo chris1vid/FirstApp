@@ -1,5 +1,5 @@
 import { StatusBar } from "expo-status-bar";
-import { SafeAreaView, StyleSheet, Text, View, Alert } from "react-native";
+import { SafeAreaView, StyleSheet, Text, View, Alert, Image, TouchableOpacity, Pressable } from "react-native";
 
 export default function App() {
   return (
@@ -25,13 +25,21 @@ export default function App() {
       </Text>
       Click above to get an alert!{'\n'}
     </Text>
-
+    <div>
+    <Image
+      source={require("./assets/splash-icon.png")}
+      style={styles.image1}
+      />
+    </div>
+    <div>
     <Text style={{fontSize: 14, textAlign: "left"}}>
 
         numberOfLines={5}
         By Taylor C. Sladeczek, for Braynic
       
+      
     </Text>
+    </div>
     </SafeAreaView>
 
   );
