@@ -1,7 +1,7 @@
 import { StatusBar } from "expo-status-bar";
-import {useState} from "react"
+import {useState} from "react";
 import { TextInput, Modal, ImageBackground, SafeAreaView, ActivityIndicator, Dimensions, ScrollView, Platform, StyleSheet, Button, Text, View, Alert, Image, TouchableOpacity, Pressable} from "react-native";
-import { scale, verticalScale, s, vs } from "react-native-size-matters"
+import { scale, verticalScale, s, vs } from "react-native-size-matters";
 
 export default function App() {
 
@@ -21,7 +21,6 @@ export default function App() {
     
     <SafeAreaView style={styles.container}>
 
-      
 
       <ScrollView 
         showsVerticalScrollIndicator={true}
@@ -35,7 +34,8 @@ export default function App() {
         justifyContent: "center",
         alignItems: "center"
       }}
-    >
+    > 
+    <>
       <Text
         style={{
           textAlign: "center",
